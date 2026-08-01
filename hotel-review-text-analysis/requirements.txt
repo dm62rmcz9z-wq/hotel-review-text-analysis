@@ -1,0 +1,11 @@
+bertopic
+hdbscan
+jupyter
+matplotlib
+networkx
+nltk
+numpy
+pandas
+scikit-learn
+sentence-transformers
+umap-learn
